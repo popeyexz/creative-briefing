@@ -84,11 +84,11 @@ Two or three directions, each one sentence that can be *seen*: "Quiet five in th
 
 **Video:** length and shape first, then every scene: what we see, which words, how it moves, what we hear, how many seconds. Offer a full list and let them change it. **Add up the seconds**: they must equal the length. People read about 3 words a second.
 
-**Image:** size and place (print or screen), what the eye sees first, second and third, the headline, everything that must be on it, how it hangs or stands. For print ask for the print shop's rules if they have them.
+**Image:** size and place (print or screen), what the eye sees first, second and third, the headline, everything that must be on it, how it hangs or stands. For print ask for the print shop's rules if they have them: size, edge to cut off, and for a standee how much the stand hides. For names on certificates or cards ask for the list as a file.
 
 **Carousel or set:** one line for each slide or piece, and what stays the same on all of them.
 
-Ask once whether they want to **see one picture of the style first**, or only the finished piece. Ask which **other versions** they need: shorter, another shape, another language.
+Ask once whether they want to **see one picture of the style first**, or only the finished piece. Ask which **other versions** they need: shorter, another shape, another language. Each one takes time to draw, so only those they will use. For an image, say that you will show three small directions first and that they pick one.
 
 ### 8. The last check
 
